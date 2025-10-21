@@ -41,10 +41,7 @@ This project was developed during my **Machine Learning Internship** as a practi
 - **RMSE:** ~1.3  
 - **MAPE:** ~19%  
 
----
-
-## 📸 Dashboard Snapshot  
-<img width="1367" height="757" alt="Screenshot 2025-09-04 181534" src="https://github.com/user-attachments/assets/2a7b3408-ed61-467a-8eac-f88410fb59b6" />
+--
 
 
 ---
@@ -58,3 +55,4 @@ This project was developed during my **Machine Learning Internship** as a practi
 
 ## 🏆 Internship Contribution  
 This fulfills **Task 1** of my internship project, focused on **Machine Learning for business forecasting** and creating **actionable dashboards** for decision-making.  
+
